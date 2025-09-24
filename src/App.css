@@ -1,38 +1,128 @@
-.App {
+.logo{
+  height: 100px;
+}
+
+.header-gradient {
+  background: #ffffff; /* white background */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 0 0 10px 10px;
+  padding: 1rem;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: rgb(140, 101, 255);
+}
+
+.nav-btn {
+  font-weight: 700;
+  background: linear-gradient(90deg, #8e2de2, #4a00e0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.nav-btn:hover {
+  transform: translateY(-2px);
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+/* generate page */
+
+.generate-container {
+    background: linear-gradient(135deg, #ffffff, #ffffff); /* keep white or change */
+    border: 2px solid blue; /* optional gradient border can be added with pseudo-elements */
+    width: 900px;
+    margin: 8rem auto 2rem auto; /* center horizontally, add top and bottom margin */
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    padding: 2rem; /* add padding for content */
+    color: #000; /* gradient text needs special handling, keep black for now */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 400px; /* optional: minimum height */
+    /* remove fixed height to allow expansion */
+}
+
+.generate-container h1 {
+    font-weight: bold;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.content-card {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    border-radius: 15px;
+}
+
+.content-card h2 {
+    color: #2575fc;
+    font-weight: 600;
+}
+
+.content-card p {
+    font-size: 1rem;
+}
+
+.content-card button {
+    width: 100%;
+}
+.btn-gradient {
+    background: linear-gradient(90deg, #8e2de2, #4a00e0);
+    color: white;
+    border: none;
+    padding: 0.5rem 2rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    cursor: pointer;
+    color: white;
+}
+
+
+/* draft page */
+
+.drafts-container {
+    padding: 2rem 0;
+}
+
+.draft-card {
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gradient-heading {
+  background: linear-gradient(90deg, #8e2de2, #4a00e0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
   text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.draft-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.delete-btn {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    border: none;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.delete-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
 }
